@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Soundmi — Landscape TV &amp; Tablet Audio Player | Shift and Change Media</title>
+  <meta name="description" content="Soundmi by Shift and Change Media: lightweight Android &amp; Fire TV landscape music player with synced lyrics, Full-Screen TV Theater Mode, Local/USB, Google Drive, LAN (DLNA/SMB/WebDAV), and Bluetooth audio.">
+  <link rel="icon" type="image/png" href="assets/app-icon-512x512.png">
+  <style>
+    :root {
+      --bg: #070B12;
+      --panel: #101827;
+      --border: #1F2F47;
+      --cyan: #38BDF8;
+      --amber: #F59E0B;
+      --text: #F1F5F9;
+      --muted: #94A3B8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, rgba(56,189,248,0.14), transparent 40%),
+                  radial-gradient(circle at 80% 25%, rgba(245,158,11,0.10), transparent 40%),
+                  var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+    }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 28px 20px 64px; }
+    nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding-bottom: 24px; border-bottom: 1px solid var(--border);
+    }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); }
+    .brand img { width: 42px; height: 42px; border-radius: 10px; }
+    .brand-title { font-size: 20px; font-weight: 800; letter-spacing: -0.02em; }
+    .brand-pub { font-size: 12px; color: var(--cyan); }
+    .nav-links { display: flex; gap: 18px; align-items: center; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500; }
+    .nav-links a:hover { color: var(--cyan); }
+    .hero {
+      display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 36px;
+      align-items: center; padding: 48px 0 36px;
+    }
+    @media (max-width: 820px) { .hero { grid-template-columns: 1fr; } }
+    h1 { font-size: 42px; line-height: 1.12; margin: 0 0 14px; letter-spacing: -0.03em; }
+    h1 span { color: var(--cyan); }
+    .lead { color: var(--muted); font-size: 17px; margin: 0 0 24px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 12px 20px; border-radius: 999px; font-weight: 700; font-size: 14px;
+      text-decoration: none; transition: transform .15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: var(--cyan); color: #06101B; }
+    .btn-secondary { background: var(--panel); color: var(--text); border: 1px solid var(--border); }
+    .banner-img {
+      width: 100%; border-radius: 18px; border: 1px solid var(--border);
+      box-shadow: 0 24px 60px rgba(0,0,0,0.55);
+    }
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+    .pill {
+      font-size: 12px; font-weight: 600; color: #CBD5E1;
+      background: rgba(16,24,39,0.85); border: 1px solid var(--border);
+      padding: 5px 12px; border-radius: 999px;
+    }
+    h2 { font-size: 24px; margin: 44px 0 18px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    @media (max-width: 820px) { .grid-3 { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--panel); border: 1px solid var(--border);
+      border-radius: 16px; padding: 20px;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 16px; color: var(--cyan); }
+    .card p { margin: 0; font-size: 14px; color: var(--muted); }
+    .shot-grid { display: grid; grid-template-columns: 1fr; gap: 22px; }
+    .shot-card {
+      background: var(--panel); border: 1px solid var(--border);
+      border-radius: 16px; overflow: hidden;
+    }
+    .shot-card img { width: 100%; display: block; }
+    .shot-cap { padding: 14px 18px; font-size: 14px; color: var(--muted); }
+    .shot-cap strong { color: var(--text); }
+    footer {
+      margin-top: 56px; padding-top: 22px; border-top: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+      color: var(--muted); font-size: 13px;
+    }
+    footer a { color: var(--cyan); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="./">
+        <img src="assets/app-icon-512x512.png" alt="Soundmi Icon">
+        <div>
+          <div class="brand-title">Soundmi</div>
+          <div class="brand-pub">Shift and Change Media</div>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="https://github.com/ekoleojo/soundmi/releases/latest">Download APK</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div>
+        <h1>Living-Room Audio, <span>Built for TV &amp; Tablets.</span></h1>
+        <p class="lead">
+          Soundmi is an ultra-lightweight (~2.7 MB) landscape music player for Amazon Fire TV (Fire OS), Android TV, and Android tablets — with live synced lyrics, 1-click Full-Screen Theater Mode, and zero ads.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://github.com/ekoleojo/soundmi/releases/latest">Download Soundmi v1.0.0 APK</a>
+          <a class="btn btn-secondary" href="https://github.com/ekoleojo/soundmi">View on GitHub</a>
+          <a class="btn btn-secondary" href="privacy-policy.html">Privacy Policy</a>
+        </div>
+        <div class="pills">
+          <span class="pill">Local &amp; USB OTG</span>
+          <span class="pill">Google Drive</span>
+          <span class="pill">DLNA · SMB · WebDAV</span>
+          <span class="pill">Bluetooth Audio</span>
+          <span class="pill">Synced .LRC Lyrics</span>
+          <span class="pill">5-Band EQ</span>
+        </div>
+      </div>
+      <div>
+        <img class="banner-img" src="assets/tv-banner-1280x720.png" alt="Soundmi Fire TV Banner">
+      </div>
+    </section>
+
+    <h2 id="features">Core Highlights</h2>
+    <div class="grid-3">
+      <div class="card">
+        <h3>10-Foot TV &amp; Tablet UI</h3>
+        <p>Enlarged landscape player stage with crisp D-pad remote focus rings, automatic TV overscan padding, and a 1-click Full-Screen Lyrics Theater Mode.</p>
+      </div>
+      <div class="card">
+        <h3>Smart Synced Lyrics</h3>
+        <p>Reads embedded MP3/FLAC/M4A tags, local sidecar .lrc files, and attached lyrics, with optional LRCLIB online search, tap-to-seek, and Wi-Fi Remote upload.</p>
+      </div>
+      <div class="card">
+        <h3>Play From Anywhere</h3>
+        <p>Stream local storage, USB drives, Google Drive (public links or TV OAuth Device Code without Play Services), DLNA/UPnP, SMB2/3 NAS shares, WebDAV, and Bluetooth audio.</p>
+      </div>
+    </div>
+
+    <h2 id="screenshots">Screenshots (1080p Landscape)</h2>
+    <div class="shot-grid">
+      <div class="shot-card">
+        <img src="assets/screenshot-1-player-lyrics-1920x1080.jpg" alt="Soundmi Enlarged Split View with Live Synced Lyrics">
+        <div class="shot-cap"><strong>Split View &amp; Live Synced Lyrics:</strong> Slim icon rail, searchable library, enlarged player stage, auto-scrolling synced lyrics, EQ presets, and active Bluetooth output.</div>
+      </div>
+      <div class="shot-card">
+        <img src="assets/screenshot-2-theater-mode-1920x1080.jpg" alt="Soundmi Full-Screen TV Lyrics Theater Mode">
+        <div class="shot-cap"><strong>Full-Screen TV Lyrics Theater Mode:</strong> One-click living-room canvas with hero album art, live spectrum bars, and sofa-readable synced lyrics.</div>
+      </div>
+      <div class="shot-card">
+        <img src="assets/screenshot-3-network-sources-1920x1080.jpg" alt="Soundmi Local Network DLNA SMB WebDAV and Google Drive">
+        <div class="shot-cap"><strong>Local Network, Cloud &amp; Wi-Fi Cast:</strong> Auto-discover DLNA servers, stream SMB2/3 NAS and WebDAV shares, connect Google Drive, or cast files &amp; lyrics from your phone.</div>
+      </div>
+    </div>
+
+    <footer>
+      <div>&copy; 2026 <strong>Shift and Change Media</strong> · Soundmi (<code>com.shiftandchangemedia.soundmi</code>)</div>
+      <div><a href="privacy-policy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="https://github.com/ekoleojo/soundmi">GitHub Repository</a></div>
+    </footer>
+  </div>
+</body>
+</html>

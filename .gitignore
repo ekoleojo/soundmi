@@ -1,0 +1,18 @@
+# Gradle & build outputs
+.gradle/
+build/
+app/build/
+local.properties
+*.hprof
+
+# Never commit release keystores or compiled store binaries to git
+# (APKs and AABs are published via GitHub Releases)
+*.keystore
+*.jks
+*.apk
+*.aab
+
+# IDE
+.idea/
+*.iml
+.DS_Store

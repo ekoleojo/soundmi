@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Soundmi</string>
+    <string name="nav_local">Local Music</string>
+    <string name="nav_drive">Google Drive</string>
+    <string name="nav_lan">Local Network</string>
+    <string name="nav_bluetooth">Bluetooth</string>
+    <string name="nav_queue">Queue &amp; Favs</string>
+    <string name="now_playing_idle">Ready to Play</string>
+    <string name="now_playing_idle_sub">Pick a track from Local, Drive, LAN, or Bluetooth</string>
+</resources>
