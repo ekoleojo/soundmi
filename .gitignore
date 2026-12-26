@@ -10,6 +10,7 @@ local.properties
 *.keystore
 *.jks
 *.apk
+!docs/downloads/*.apk
 *.aab
 
 # IDE
